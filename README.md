@@ -1,6 +1,6 @@
-### Hi there, I'm Ritesh 👋
+### Hi there, I'm DevOps / cloud-native engineer 👋
 
-DevOps / cloud-native engineer who likes building platforms end to end and debugging them when they break.
+ Who likes building platforms end to end and debugging them when they break.
 
 - 🌐 Contributor to [Meshery](https://github.com/meshery/meshery), the cloud-native manager (CNCF)
 - 🌟 Former Meshmate at [Layer5](https://layer5.io), helping new contributors get started
